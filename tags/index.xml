@@ -7,10 +7,91 @@
     <generator>Source Themes academia (https://sourcethemes.com/academic/)</generator>
     <language>en-us</language>
     <copyright>Copyright &amp;copy; {year}</copyright>
-    <lastBuildDate>Mon, 09 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 18 Nov 2026 00:00:00 +0000</lastBuildDate>
     
 	    <atom:link href="https://miru-ffm.org/tags/index.xml" rel="self" type="application/rss+xml" />
     
+    
+    <item>
+      <title>MAC</title>
+      <link>https://miru-ffm.org/tags/mac/</link>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://miru-ffm.org/tags/mac/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Mycobacterium avium</title>
+      <link>https://miru-ffm.org/tags/mycobacterium-avium/</link>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://miru-ffm.org/tags/mycobacterium-avium/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Mycobacterium chimaera</title>
+      <link>https://miru-ffm.org/tags/mycobacterium-chimaera/</link>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://miru-ffm.org/tags/mycobacterium-chimaera/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Mycobacterium intracellulare</title>
+      <link>https://miru-ffm.org/tags/mycobacterium-intracellulare/</link>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://miru-ffm.org/tags/mycobacterium-intracellulare/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>non-tuberculous mycobacteria</title>
+      <link>https://miru-ffm.org/tags/non-tuberculous-mycobacteria/</link>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://miru-ffm.org/tags/non-tuberculous-mycobacteria/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>NTM</title>
+      <link>https://miru-ffm.org/tags/ntm/</link>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://miru-ffm.org/tags/ntm/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>ntmscope_meta</title>
+      <link>https://miru-ffm.org/tags/ntmscope_meta/</link>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://miru-ffm.org/tags/ntmscope_meta/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>SGM</title>
+      <link>https://miru-ffm.org/tags/sgm/</link>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://miru-ffm.org/tags/sgm/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>slow-growing mycobacteria</title>
+      <link>https://miru-ffm.org/tags/slow-growing-mycobacteria/</link>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://miru-ffm.org/tags/slow-growing-mycobacteria/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>Hansen&#39;s Disease</title>
@@ -54,24 +135,6 @@
       <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
       
       <guid>https://miru-ffm.org/tags/mycobacterium-abscessus/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>non-tuberculous mycobacteria</title>
-      <link>https://miru-ffm.org/tags/non-tuberculous-mycobacteria/</link>
-      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://miru-ffm.org/tags/non-tuberculous-mycobacteria/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>NTM</title>
-      <link>https://miru-ffm.org/tags/ntm/</link>
-      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://miru-ffm.org/tags/ntm/</guid>
       <description></description>
     </item>
     
@@ -274,15 +337,6 @@
     </item>
     
     <item>
-      <title>Mycobacterium chimaera</title>
-      <link>https://miru-ffm.org/tags/mycobacterium-chimaera/</link>
-      <pubDate>Sun, 07 Dec 2025 00:00:00 +0000</pubDate>
-      
-      <guid>https://miru-ffm.org/tags/mycobacterium-chimaera/</guid>
-      <description></description>
-    </item>
-    
-    <item>
       <title>transmission</title>
       <link>https://miru-ffm.org/tags/transmission/</link>
       <pubDate>Sun, 07 Dec 2025 00:00:00 +0000</pubDate>
@@ -427,38 +481,11 @@
     </item>
     
     <item>
-      <title>MAC</title>
-      <link>https://miru-ffm.org/tags/mac/</link>
-      <pubDate>Mon, 15 Jul 2024 00:00:00 +0000</pubDate>
-      
-      <guid>https://miru-ffm.org/tags/mac/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Mycobacterium avium</title>
-      <link>https://miru-ffm.org/tags/mycobacterium-avium/</link>
-      <pubDate>Mon, 15 Jul 2024 00:00:00 +0000</pubDate>
-      
-      <guid>https://miru-ffm.org/tags/mycobacterium-avium/</guid>
-      <description></description>
-    </item>
-    
-    <item>
       <title>Mycobacterium avium complex</title>
       <link>https://miru-ffm.org/tags/mycobacterium-avium-complex/</link>
       <pubDate>Mon, 15 Jul 2024 00:00:00 +0000</pubDate>
       
       <guid>https://miru-ffm.org/tags/mycobacterium-avium-complex/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Mycobacterium intracellulare</title>
-      <link>https://miru-ffm.org/tags/mycobacterium-intracellulare/</link>
-      <pubDate>Mon, 15 Jul 2024 00:00:00 +0000</pubDate>
-      
-      <guid>https://miru-ffm.org/tags/mycobacterium-intracellulare/</guid>
       <description></description>
     </item>
     
@@ -472,38 +499,11 @@
     </item>
     
     <item>
-      <title>SGM</title>
-      <link>https://miru-ffm.org/tags/sgm/</link>
-      <pubDate>Mon, 15 Jul 2024 00:00:00 +0000</pubDate>
-      
-      <guid>https://miru-ffm.org/tags/sgm/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>slow-growing mycobacteria</title>
-      <link>https://miru-ffm.org/tags/slow-growing-mycobacteria/</link>
-      <pubDate>Mon, 15 Jul 2024 00:00:00 +0000</pubDate>
-      
-      <guid>https://miru-ffm.org/tags/slow-growing-mycobacteria/</guid>
-      <description></description>
-    </item>
-    
-    <item>
       <title>Mycobacterium malmoense</title>
       <link>https://miru-ffm.org/tags/mycobacterium-malmoense/</link>
       <pubDate>Thu, 27 Jun 2024 00:00:00 +0000</pubDate>
       
       <guid>https://miru-ffm.org/tags/mycobacterium-malmoense/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>ntmscope_meta</title>
-      <link>https://miru-ffm.org/tags/ntmscope_meta/</link>
-      <pubDate>Thu, 27 Jun 2024 00:00:00 +0000</pubDate>
-      
-      <guid>https://miru-ffm.org/tags/ntmscope_meta/</guid>
       <description></description>
     </item>
     
